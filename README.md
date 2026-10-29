@@ -1,3 +1,5 @@
+> **📦 이 저장소는 [hwpx-python-tools](https://github.com/fakeminjun7321/hwpx-python-tools/tree/main/md-hwpx-maker)로 옮겨졌습니다.** 커밋 히스토리도 함께 옮겨졌고, 이 저장소는 더 이상 업데이트되지 않습니다.
+
 # Markdown → HWPX Maker
 
 Markdown 파일을 한글 `.hwpx`로 변환하는 독립 프로젝트입니다.
